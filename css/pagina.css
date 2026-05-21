@@ -12,12 +12,14 @@ h2{
     text-align: center;
 }
 p{
-    color: green;
+    color: #4fc3f7;
     font-family: arial, Helvetica, sans-serif;
     font-size: 20px;
     text-align: center;
-    font-weight: bold;  
-    font-style: italic; 
+    font-weight: bold;
+    font-style: italic;
+    position: relative;
+    top: 650px;
 }
 
 body{
